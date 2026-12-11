@@ -39,6 +39,8 @@ Başvuru, şikâyet ve ihlal bildiriminin temel şartları için [Başvuru ve ih
 
 ## Tazminat ve ceza yolunu yönlendir
 
+Görevli mahkeme, zamanaşımı, suçların şikâyete bağlılığı ve doğrulanmış yargı kararları için [yargı kararları dizinini](yargi-kararlari.md) aç.
+
 - 6698 m.11/1(ğ) ve m.14/3 bakımından zararın giderilmesi ile Kuruldan istenen ihlalin giderilmesi farklı taleplerdir. Tazminat için ilişki, taraf statüsü, zarar, illiyet ve uygulanacak genel veya özel hükümler üzerinden görev, başvuru şartı ve süre araştırılır. Kurul kararını tazminat kararı olarak sunma. [2021/1217 sayılı karar özeti](https://www.kvkk.gov.tr/Icerik/7271/2021-1217).
 - Suç iddiasında 6698 m.17 ve güncel TCK m.135–140 çerçevesinde ceza hukuku incelemesine yönlendir. Fiil, şüpheli, şikâyete bağlılık ve başvuru koşulları ayrı değerlendirilir. Kurula şikâyet, bir suç duyurusu veya ceza soruşturması yerine geçmez. [2018/156 sayılı karar özeti](https://www.kvkk.gov.tr/Icerik/5425/2018-156).
 

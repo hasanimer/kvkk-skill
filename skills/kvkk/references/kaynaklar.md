@@ -18,6 +18,8 @@ Yaptırım incelemesinde fiile uyan m.18 bendini, muhatabın rolünü ve zamansa
 
 ## Kurul kararı araştırması
 
+İçerik tarihine kadar doğrulanmış ilke kararları ve genel etkili kararlar [ilke kararları dizinindedir](ilke-kararlari.md). Doğrulanmış yargı kararları [yargı kararları dizinindedir](yargi-kararlari.md).
+
 1. [Kurumun Kurul Kararları dizininden](https://www.kvkk.gov.tr/Icerik/5419/kurul-kararlari) başla. Bilinen kararı sayı ve tarihle, yeni konuyu veri işleme faaliyeti ve madde/kavramla ara. Genel kural için ayrıca [ilke kararları dizinini](https://www.kvkk.gov.tr/Icerik/7201/ilke-kararlari) ve varsa Resmî Gazete yayımını kontrol et. Duyuruyu açtığında sonraki açıklama, süre uzatımı ve yürürlük değişikliğini ayrıca ara.
 2. Her karar için karar türü, tarih, sayı, bağlantı, olayın ayırt edici olgusu, uygulanan normun o tarihteki sürümü ve hüküm veya açıklanan sonucu kaydet. Olay benzerliğini ve sonuca etki eden farklılığı tek cümlede göster. Özet kaynakta görünmeyen gerekçeyi veya başvurunun akıbetini varsayma.
 3. Çıktıda yalnız kararla doğrulayabildiğin önermeyi kullan. Eski m.6 veya m.9 metnine dayanan bir kararın olay ölçütü güncel iş için yararlı olabilir. Güncel hüküm ve geçiş kuralını ayrıca uygula. İşlem iptali veya süre tartışmasında varsa ilgili mahkeme içtihadını Kurul kararından ayrı künyele.

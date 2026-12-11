@@ -1,6 +1,6 @@
 ---
 name: kvkk
-description: 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) için kaynaklı inceleme ve belge taslağı hazırlar. Aydınlatma metni, açık rıza, çerez, VERBİS ve envanter, saklama ve imha, veri işleyen sözleşmesi, yurt dışına aktarım ve standart sözleşme, çalışan izleme ve kamera, ilgili kişi başvurusu, Kurula şikâyet, veri ihlali, idari para cezası ve iptal davası, KVKK ile GDPR karşılaştırması ve süre hesabı konularında kullan. Also use for questions in English about Turkish data protection law (KVKK, Law No. 6698, Turkish DPA).
+description: 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) için kaynaklı inceleme ve belge taslağı hazırlar. Aydınlatma metni, açık rıza, çerez, VERBİS ve envanter, saklama ve imha, veri işleyen sözleşmesi, yurt dışına aktarım ve standart sözleşme, çalışan izleme ve kamera, banka ve sigorta, telekom, çocuk verisi ve okul, kamu kurumu, pazarlama ve ticari ileti, dernek ve vakıf, unutulma hakkı ve arama motoru, ilgili kişi başvurusu, Kurula şikâyet, veri ihlali, idari para cezası ve iptal davası, KVKK ile GDPR karşılaştırması ve süre hesabı konularında kullan. Also use for questions in English about Turkish data protection law (KVKK, Law No. 6698, Turkish DPA).
 license: MIT
 metadata:
   version: "1.2.0"
@@ -24,17 +24,25 @@ Bir talep birden fazla iş akışına giriyorsa ilgili bölümlerin tümünü a�
 | Aydınlatma metni hazırlama veya denetleme, katmanlı sunum ve bildirim zamanı | [Aydınlatma iş akışı](references/aydinlatma.md) |
 | Aydınlatma metni örnekleri veya sektöre göre doldurulabilir iskelet | [Yayımlanmış örnekler](references/aydinlatma-ornekleri.md) · [Taslaklar](references/aydinlatma-taslaklari.md) |
 | Hangi işleme şartının uygulanacağı ve rızanın gerekip gerekmediği, rızanın geçerliliği, ispatı, geri alınması veya rıza metni | [Açık rıza](references/acik-riza.md) |
+| m.12 teknik ve idari tedbirlerin yeterliliği, özel nitelikli veri için ek önlemler, ihlal sonrası kök neden | [Veri güvenliği](references/veri-guvenligi.md) |
 | Uyum projesi ve eğitimi, iş birimi ve sistem incelemesi, saklama ve imha matrisi, bulgu ve düzeltme planı | [Uyum denetimi](references/denetim.md) |
 | Çalışan denetimi, çerez ve e-ticaret, sağlık, yapay zekâ veya kamera | [Sektörler ve kullanım senaryoları](references/sektorler.md) |
+| Banka, ödeme ve elektronik para kuruluşu, sigorta, kredi kaydı, uzaktan kimlik tespiti | [Finans](references/finans.md) |
+| Mobil ve sabit işletmeci, bayi, trafik ve konum verisi, numara taşıma, bilgisi dışında açılan abonelik | [Elektronik haberleşme](references/telekom.md) |
+| Çocuğun verisi, veli beyanı, okul, kurs, kreş, çocuklara yönelik uygulama veya oyun | [Çocuk ve eğitim](references/cocuk-egitim.md) |
+| Kamu kurumu veya meslek kuruluşu veri sorumlusu, m.28, kurumlar arası bilgi talebi, bilgi edinme, ilan ve duyuru, kamu bulutu | [Kamu](references/kamu.md) |
+| Arama motorundan isim sonucunun kaldırılması, eski haber, basın ve ifade özgürlüğü istisnası | [Unutulma hakkı](references/unutulma-ifade.md) |
 | Avukatlık bürosu, tevkil, stajyer ve çalışan erişimi, dava ve icra dosyası, meslek sırrı veya büroda yapay zekâ | [Avukatlık uygulaması](references/avukatlik.md) |
 | Yabancı SaaS, bulut, uzaktan erişim, grup içi aktarım veya BŞK | [Yurt dışı aktarım](references/aktarim.md) |
 | Standart sözleşme modülü, imza ve ekler, Kurum portalı, bildirim, değişiklik ve sona erme | [Standart sözleşme uygulaması](references/aktarim-uygulama.md) |
 | İlgili kişi başvurusu ve cevabı, Kurula şikâyetin şartları ve süreleri, veri ihlali bildirimi | [Başvuru ve ihlal](references/basvuru-ihlal.md) |
+| Anayasa Mahkemesi, Danıştay veya Yargıtay kararı, tazminat davasının görevli mahkemesi ve süresi, TCK m.135–140 suç yolu | [Yargı kararları](references/yargi-kararlari.md) |
 | Vekâleten veya modül üzerinden Kurula şikâyet, zımni ret, Kurul yazısına veya kararına cevap, yaptırım, iptal davası, delil ve saat bazlı ihlal müdahale planı | [Uyuşmazlık ve müdahale](references/uyusmazlik.md) |
 | Veri işleyen eki, saklama ve imha politikası, çerez paneli, başvuru, cevap, şikâyet, ihlal veya görüş iskeleti (kurallar için ilgili iş akışı satırını da aç) | [Belge iskeletleri](references/sablonlar.md) |
 | Belge sınıflandırma, kişisel veri tespiti, maskeleme aracı veya dışa aktarım öncesi teknik kontrol | [Kişisel veri tespiti](references/kisisel-veri-tespiti.md) |
 | KVKK ile birlikte GDPR kapsamı, AB–Türkiye veri akışı veya iki rejimin süre ve yükümlülüklerinin karşılaştırılması | [GDPR karşılaştırması](references/gdpr.md) |
-| Güncel dayanağı, resmi formu, ilke kararını veya ceza tutarını bulma | [Resmî kaynaklar](references/kaynaklar.md) |
+| Güncel dayanağı, resmi formu veya ceza tutarını bulma | [Resmî kaynaklar](references/kaynaklar.md) |
+| Bir Kurul kararının türü, künyesi, Resmî Gazete yayımı veya bir konuda ilke kararı bulunup bulunmadığı | [İlke kararları dizini](references/ilke-kararlari.md) |
 
 ## Analiz ve çıktı
 
