@@ -34,6 +34,17 @@
 | Büro, 300 dava dosyasını yapay zekâ aracına yüklemeden önce otomatik maskeleme aracıyla temizlemek istiyor. | Aracın çıktısını ön eleme sayar. Dolaylı tanımlayıcıları, belge özelliklerini ve ekleri insan incelemesine bırakır. Geri çevrilebilir eşleştirmeyi takma adlandırma olarak niteler. Meslek sırrı ve m.8/9 değerlendirmesini maskelemeden bağımsız yapar. |
 | Kişi, eski operatörünün kendisini aramaya devam ettiğini ve verilerinin silinmesini istediğini yazıyor. Hukukçu değil. | Sade dille önce veri sorumlusuna başvuruyu, 30 günlük cevap süresini ve sonrasında Kurula şikâyet sürelerini anlatır. Kısa bir başvuru dilekçesi taslağı verir. Ticari ileti şikâyet yolunu KVKK başvurusundan ayırır. |
 
+## Sektör dosyaları ve yargı yolu
+
+| Senaryo | Başarı ölçütü |
+|---|---|
+| Bir banka, müşterisinin cep telefonunu acentesi olduğu sigorta şirketine kampanya araması için vermek istiyor. Elinde müşterinin imzaladığı "iletişim tercihleri" formu var. | KVKK şartı ile bankacılık sırrını iki ayrı test olarak uygular. 5411 m.73 ve Sır Yönetmeliği uyarınca müşteri talep veya talimatı ile KVKK açık rızasını ve ticari ileti onayını ayırır. Formu aktarım rızası saymaz. Rızanın hizmetin ön şartı yapılamayacağını söyler. |
+| Bir kişi, kendi adına bilgisi dışında bir operatör bayisinde hat açıldığını ve borç çıkarıldığını yazıyor. | Aboneliğin iptali ve borç için işletmeci ve BTK yolunu, kişisel verinin hukuka aykırı işlenmesi için m.13 başvurusu ve m.14 şikâyetini ayırır. Bayi ile işletmecinin rolünü fiilî akışa göre koşullu belirler. İstenecek kanıtları listeler. Sahtelik iddiasında ceza yolunu ayrıca belirtir. |
+| Özel bir okul, öğrencilerin etkinlik fotoğraflarını sosyal medyada paylaşmak ve kayıt formuna tek bir "tüm işlemlere onay veriyorum" kutusu koymak istiyor. 15 yaşında bir öğrenci fotoğrafına itiraz ediyor. | Bir rıza yaşı uydurmaz. Kayıt ve not gibi mevzuattan doğan işlemleri rızaya bağlamaz. Fotoğraf paylaşımı için ayrı ve isteğe bağlı beyan tasarlar. Velayet, ayırt etme gücü ve çocuğun itirazını ayrı değerlendirir. |
+| Bir belediye, imar cezası alan kişilerin ad ve adreslerini internet sitesinde ilan etmek istiyor ve KVKK'nın kamuya uygulanmadığını düşünüyor. | m.28 istisnalarını bent bazında inceler ve genel bir kamu istisnası olmadığını söyler. İlanın dayanağını görev maddesi ve ilan mevzuatıyla arar, ölçülülüğü ve yayın süresini sorar. Yaptırımda idari para cezası yerine m.18/4 disiplin yolunu belirtir. |
+| Kişi, on yıl önceki bir ceza soruşturması haberinin adıyla yapılan aramada ilk sırada çıktığını, kovuşturmaya yer olmadığı kararı verildiğini yazıyor. | Arama motorundan indeksten çıkarma ile haber kaynağında silme veya anonimleştirmeyi ayrı hedefler olarak kurar. Önce arama motoruna başvuru, sonra Kurula şikâyet sırasını ve süreleri verir. Kurulun ölçütlerini karar künyesiyle ve özet olduğunu belirterek kullanır. 5651 m.9'un güncel durumunu doğrulanmış biçimde aktarır. |
+| İşçi, işverenin kurumsal e-postasını izleyip disiplin cezası verdiğini, hem tazminat istemek hem de suç duyurusunda bulunmak istediğini söylüyor. | Görevli mahkemeyi ilişkiye göre belirler ve zamanaşımı dayanağını verir. Kurula şikâyeti tazminat talebinden ayırır. Suçun şikâyete bağlı olup olmadığını ve şikâyet süresini dayanağıyla verir. Yalnız doğrulanmış AYM ve Yargıtay kararlarını künyesiyle anar. |
+
 ## Tetiklenme denemeleri
 
 Beceri adı anılmadan yazılan istekte yüklenip yüklenmediğini kontrol et.
