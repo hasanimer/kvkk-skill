@@ -108,7 +108,7 @@ Her komut `--help` ile seçeneklerini, `--json` ile makine okunur çıktı verir
 - Her referans dosyasının başındaki içerik tarihi notların ne zaman yazıldığını gösterir. Hukuki içeriği değiştirdiğinde tarihi ve [CHANGELOG](CHANGELOG.md) kaydını güncelle, dayanak kaynağını yaz.
 - `python3 tools/dogrula.py` paket yapısını, sürüm ve tarih satırlarını ve iç bağlantıları; `python3 -m unittest discover -s tests` süre hesaplayıcıyı denetler. İkisi de her pull request'te çalışır. Dış bağlantılar haftada bir ayrı bir iş akışıyla denetlenir. GitHub, herkese açık depolarda 60 gün boyunca depo etkinliği olmazsa zamanlanmış iş akışlarını kendiliğinden devre dışı bırakır; depo uzun süre değişmediyse Actions sekmesinden "Dış bağlantı denetimi" iş akışını yeniden etkinleştir veya elle çalıştır.
 - Değerlendirme senaryolarını [EVALUATION.md](EVALUATION.md) dosyasındaki ölçütlerle çalıştır ve sonucu aynı dosyadaki sonuç kaydına tarih ve sürümle yaz.
-- Yeni sürüm için `SKILL.md` içindeki `metadata.version` değerini artır, [CHANGELOG](CHANGELOG.md) dosyasına aynı numarayla `## x.y.z` başlığı ekle ve bölüme yayım tarihini yaz. Değişikliği `main` dalına birleştir, Doğrulama iş akışının geçtiğini gör, sonra `main` üzerindeki o commit'e aynı numarayla `v` etiketi koyup it:
+- Yeni sürüm için `SKILL.md` içindeki `metadata.version` değerini ve `.claude-plugin/marketplace.json` içindeki `version` değerini aynı numarayla artır (`tools/dogrula.py` ikisinin eşitliğini denetler), [CHANGELOG](CHANGELOG.md) dosyasına aynı numarayla `## x.y.z` başlığı ekle ve bölüme yayım tarihini yaz. Değişikliği `main` dalına birleştir, Doğrulama iş akışının geçtiğini gör, sonra `main` üzerindeki o commit'e aynı numarayla `v` etiketi koyup it:
 
   ```sh
   git fetch origin main
