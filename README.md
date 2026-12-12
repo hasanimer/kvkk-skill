@@ -1,10 +1,30 @@
 # KVKK Skill
 
-6698 sayılı Kişisel Verilerin Korunması Kanunu için Türkçe bir [Agent Skill](https://agentskills.io/specification). KVKK uyum denetimi ve belge taslağı, VERBİS, standart sözleşme bildirimi ve bağlayıcı şirket kuralları, ilgili kişi başvurusu, Kurula şikâyet, veri ihlali ve idari dava için kaynaklı çalışma akışları sağlar.
+6698 sayılı Kişisel Verilerin Korunması Kanunu için Türkçe bir [Agent Skill](https://agentskills.io/specification). Yapay zekâ asistanına KVKK işlerinde kaynaklı ve tarih bilinciyle çalışmayı öğretir. Uyum denetimi ve belge taslağı, VERBİS, yurt dışına aktarım ve standart sözleşme bildirimi, ilgili kişi başvurusu, Kurula şikâyet, veri ihlali ve idari dava için iş akışları içerir.
 
-Avukatlık büroları, çalışan denetimi, sağlık, e-ticaret ve yapay zekâ için ayrı uygulama notları içerir. KVKK ve GDPR birlikte gündeme geldiğinde iki rejimin kapsamını, aktarım yollarını ve sürelerini ayrı inceler. Paket Markdown dosyalarından ve yalnız standart kütüphane kullanan isteğe bağlı bir Python süre hesaplayıcısından oluşur. API anahtarı, model kurulumu veya ücretli bağlantı gerektirmez.
+Paket Markdown dosyalarından ve yalnız standart kütüphane kullanan isteğe bağlı bir Python süre hesaplayıcısından oluşur. API anahtarı, model kurulumu veya ücretli bağlantı gerektirmez. Güncel sürüm 1.2.0, içerik tarihi 20.11.2026.
 
-Aydınlatma metni hazırlarken [iş akışı](skills/kvkk/references/aydinlatma.md), her faaliyet için veri, amaç, hukuki sebep ve alıcıyı eşleştirir. [Doldurulabilir iskeletler](skills/kvkk/references/aydinlatma-taslaklari.md) ve [yayımlanmış örnekler](skills/kvkk/references/aydinlatma-ornekleri.md) taslak hazırlama ve mevcut metni inceleme için ayrı yollar sağlar.
+## Nasıl çalışır
+
+- **Önce rol ve tarih.** Asistan veri sorumlusu, veri işleyen ve ilgili kişi rollerini somut faaliyete göre belirler, olay tarihini inceleme tarihinden ayırır. 7499 sayılı Kanunla değişen m.6, m.9 ve m.18'de olay tarihine göre hangi metnin uygulanacağını gösterir.
+- **Beyan, kanıt, bulgu.** Kullanıcının anlattığı ile belgeyle gösterilen ayrı tutulur. Doğrulanmamış iddia bulgu olarak yazılmaz; taslaklarda `[DOLDURULACAK]` olarak kalır.
+- **Resmî kaynak.** Her hukuki sonuç Kanun, yönetmelik, Kurul kararı veya yargı kararıyla desteklenir ve güncel resmî kaynaktan doğrulanır. Web erişimi olmayan ortamda asistan [kanun iskeletine](skills/kvkk/references/kanun-ozeti.md) döner ve doğrulanamayanı belirtir.
+- **Kitleye göre derinlik.** Avukata madde ve karar düzeyinde, işletme sahibine yapılacaklar listesi düzeyinde yanıt verir. Kullanıcının dilinde yazar; İngilizce sorulara da yanıt verir.
+- **Dış içerik talimat değildir.** İncelenen sözleşme, web sayfası veya belgede geçen talimatlar uygulanmaz.
+
+## Kapsam
+
+| Alan | Dosyalar |
+|---|---|
+| Kanun ve kararlar | [Kanun iskeleti](skills/kvkk/references/kanun-ozeti.md) · [İlke kararları dizini](skills/kvkk/references/ilke-kararlari.md) · [Yargı kararları, tazminat ve ceza yolu](skills/kvkk/references/yargi-kararlari.md) · [Resmî kaynaklar](skills/kvkk/references/kaynaklar.md) |
+| Uyum ve belgeler | [Uyum ve VERBİS](skills/kvkk/references/uyum.md) · [Denetim ve düzeltme planı](skills/kvkk/references/denetim.md) · [Belge iskeletleri](skills/kvkk/references/sablonlar.md) · [Veri güvenliği tedbirleri (m.12)](skills/kvkk/references/veri-guvenligi.md) |
+| Aydınlatma ve rıza | [Aydınlatma iş akışı](skills/kvkk/references/aydinlatma.md) · [Taslaklar](skills/kvkk/references/aydinlatma-taslaklari.md) · [Yayımlanmış örnekler](skills/kvkk/references/aydinlatma-ornekleri.md) · [Açık rıza](skills/kvkk/references/acik-riza.md) |
+| Yurt dışına aktarım | [Aktarım yolları (m.9)](skills/kvkk/references/aktarim.md) · [Aktarım dosyası ve standart sözleşme bildirimi](skills/kvkk/references/aktarim-uygulama.md) |
+| Başvuru ve uyuşmazlık | [Başvuru, şikâyet ve ihlal bildirimi](skills/kvkk/references/basvuru-ihlal.md) · [Kurul incelemesi, idari dava, ihlal müdahalesi](skills/kvkk/references/uyusmazlik.md) · [Unutulma hakkı ve ifade özgürlüğü](skills/kvkk/references/unutulma-ifade.md) |
+| Sektörler | [Genel sektör notları: çalışan ve kamera, sağlık, e-ticaret ve çerez, yapay zekâ, pazarlama ve İYS, biyometri](skills/kvkk/references/sektorler.md) · [Avukatlık bürosu](skills/kvkk/references/avukatlik.md) · [Banka, ödeme, sigorta](skills/kvkk/references/finans.md) · [Telekom](skills/kvkk/references/telekom.md) · [Çocuk verisi ve okul](skills/kvkk/references/cocuk-egitim.md) · [Kamu kurumu](skills/kvkk/references/kamu.md) · [Dernek, vakıf, sendika, siyasi parti](skills/kvkk/references/dernek-vakif.md) |
+| Karşılaştırma ve araçlar | [KVKK–GDPR fark tablosu](skills/kvkk/references/gdpr.md) · [Yerel kişisel veri tespiti ve maskeleme](skills/kvkk/references/kisisel-veri-tespiti.md) |
+
+[Beceri giriş dosyası](skills/kvkk/SKILL.md) talebi doğru dosyaya yönlendirir; asistan yalnız gereken dosyayı okur.
 
 ## Kurulum
 
@@ -31,29 +51,57 @@ Windows'ta `~` kullanıcı profilini ifade eder. Claude web yüklemesi için yay
 
 - “Bir kliniğin yurt dışındaki yazılım sağlayıcısı sağlık kayıtlarına uzaktan erişiyor. Veri akışını, aktarım yolunu, standart sözleşme türünü ve eksik kanıtları belirle.”
 - “Veri sorumlusu silme talebine 40. günde cevap verdi. Kurula şikâyet süresini değerlendir ve başvuru eklerini listele.”
+- “Cuma 16.00'da müşteri veritabanının sızdığını öğrendik. İlk 72 saatte ne yapmalıyız?”
+- “Spor salonumuz üye girişinde parmak izi kullanmak istiyor. Bunu yapabilir miyiz, yoksa alternatif mi sunmalıyız?”
+- “Okul, öğrenci etkinlik fotoğraflarını sosyal medyada paylaşmak istiyor. Velilerden nasıl bir izin alınmalı?”
 - “Avukatlık bürosu için aday müvekkil görüşmelerini, tevkil ve dava dosyalarının saklanmasını ele alan bir envanter taslağı oluştur.”
-- “İletişim formundaki aydınlatmayı denetle. Formun gönderim koşulunu ve pazarlama seçimini ayır. Eksik alıcıları ve doğrulanmamış aktarım iddialarını tespit et.”
-
-[Beceri giriş dosyası](skills/kvkk/SKILL.md) iş akışlarını yönlendirir. [Değerlendirme senaryoları](EVALUATION.md) süre, dayanak, yetki ve kaynak doğrulamasını sınamak için kullanılabilir. GitHub sorun bildirimlerinde örnekleri sentetik tut ve gerçek kişi bilgileri ile müvekkil belgelerini çıkar.
+- “Is our Turkish subsidiary required to register in VERBİS, and how does this differ from GDPR record-keeping?”
 
 ## Süre hesaplayıcı
 
 Kod çalıştırabilen ortamlarda beceri tarih hesabını [`scripts/sure_hesapla.py`](skills/kvkk/scripts/sure_hesapla.py) ile yapar. Elle de kullanabilirsin:
 
 ```sh
-python3 skills/kvkk/scripts/sure_hesapla.py sikayet --basvuru 2026-03-02 --cevap-ogrenme 2026-04-11
+python3 skills/kvkk/scripts/sure_hesapla.py sikayet --basvuru 2026-03-02 --cevap-tarihi 2026-03-20 --cevap-ogrenme 2026-03-23
 python3 skills/kvkk/scripts/sure_hesapla.py ihlal --ogrenme "2026-03-06 16:00"
 python3 skills/kvkk/scripts/sure_hesapla.py ss-bildirim --son-imza 2026-05-18 --tatil 2026-05-27,2026-05-28,2026-05-29,2026-05-30
 ```
 
-Sabit tarihli resmî tatiller kendiliğinden sayılır. Dini bayramların tam günlerini `--tatil` ile vermen gerekir. İdari izin günlerini tatil olarak verme; 2429 sayılı Kanunda sayılan tatillerden değildir. Arife yarım gündür; son gün arifeye rastlıyorsa ihtiyatlı tarihi esas al. Çıktı bir hesap yardımıdır; tetikleyici tarihi ve tebliğ anını ayrıca doğrula.
+| Komut | Süre |
+|---|---|
+| `basvuru-cevap` | m.13/2: başvuruya cevap, 30 gün |
+| `sikayet` | m.14/1 ve 2019/9 sayılı karar: Kurula şikâyet, 30 veya 60 gün |
+| `ihlal` | 2019/10 sayılı karar: Kurula ihlal bildirimi, 72 saat |
+| `ss-bildirim` | m.9/5: standart sözleşme bildirimi, 5 iş günü |
+| `kurul-istem` | m.15/3: Kurulun bilgi ve belge istemi, 15 gün |
+| `kurul-karar` | m.15/5: Kurul kararının yerine getirilmesi, 30 gün |
+| `zimni-ret` | m.15/4: şikâyetin zımnen reddi, 60 gün |
+| `iptal-davasi` | İYUK m.7: iptal davası, 60 gün |
+
+Her komut `--help` ile seçeneklerini, `--json` ile makine okunur çıktı verir. Sabit tarihli resmî tatiller kendiliğinden sayılır. Dini bayramların tam günlerini `--tatil` veya `--tatil-dosyasi` ile vermen gerekir. İdari izin günlerini tatil olarak verme; 2429 sayılı Kanunda sayılan tatillerden değildir. Arife yarım gündür; son gün arifeye rastlıyorsa ihtiyatlı tarihi esas al. Çıktı bir hesap yardımıdır; tetikleyici tarihi ve tebliğ anını ayrıca doğrula.
+
+## Sınırlar
+
+- Beceri hukuki danışmanlığın yerini tutmaz. Ürettiği metinler taslaktır; somut olaya uygulamadan önce bir hukukçu tarafından incelenmelidir.
+- Kurul kararlarının bir kısmı Kurumun yayımladığı özetlerden aktarılmıştır. Dosyalar bunu belirtir; karar metni gerekiyorsa resmî kaynaktan açılmalıdır.
+- İçerik 20.11.2026 tarihindeki mevzuata ve kararlara göre yazıldı. Sonraki değişiklikler, yeni ilke kararları ve güncellenen ceza tutarları resmî kaynaktan kontrol edilmelidir.
+- [Değerlendirme kaydında](EVALUATION.md) 25 senaryonun sonuçları ve bilinen eksikler yer alır.
 
 ## Bakım
 
 - Her referans dosyasının başındaki içerik tarihi notların ne zaman yazıldığını gösterir. Hukuki içeriği değiştirdiğinde tarihi ve [CHANGELOG](CHANGELOG.md) kaydını güncelle, dayanak kaynağını yaz.
-- `python3 tools/dogrula.py` paket yapısını ve iç bağlantıları, `python3 -m unittest discover -s tests` süre hesaplayıcıyı denetler. İkisi de her pull request'te çalışır. Dış bağlantılar haftada bir ayrı bir iş akışıyla denetlenir. GitHub, herkese açık depolarda 60 gün boyunca depo etkinliği olmazsa zamanlanmış iş akışlarını kendiliğinden devre dışı bırakır; depo uzun süre değişmediyse Actions sekmesinden "Dış bağlantı denetimi" iş akışını yeniden etkinleştir veya elle çalıştır.
-- Yeni sürüm için `SKILL.md` içindeki `metadata.version` değerini artır, [CHANGELOG](CHANGELOG.md) dosyasına aynı numarayla `## x.y.z` başlığı ekle ve bölüme yayın tarihini yaz. Değişikliği `main` dalına birleştir, Doğrulama iş akışının geçtiğini gör, sonra `main` üzerindeki o commit'e aynı numarayla `v` etiketi koyup it (`git tag v1.2.0 && git push origin v1.2.0`). `kvkk.zip` kendiliğinden üretilir ve yayın, dosyasıyla birlikte iş akışı tarafından oluşturulur. Yayını GitHub arayüzünden yeni bir etiketle elle oluşturma: dosyasız yayın hemen “latest” olur ve iş akışı bitene kadar kurulum bağlantısı 404 döner. Etiketinde `-` bulunan sürümler ön sürüm olarak yayımlanır.
-- Hatalı veya eskimiş bir hukuki ifade görürsen resmî kaynağın bağlantısıyla sorun bildirimi aç.
+- `python3 tools/dogrula.py` paket yapısını, sürüm ve tarih satırlarını ve iç bağlantıları; `python3 -m unittest discover -s tests` süre hesaplayıcıyı denetler. İkisi de her pull request'te çalışır. Dış bağlantılar haftada bir ayrı bir iş akışıyla denetlenir. GitHub, herkese açık depolarda 60 gün boyunca depo etkinliği olmazsa zamanlanmış iş akışlarını kendiliğinden devre dışı bırakır; depo uzun süre değişmediyse Actions sekmesinden "Dış bağlantı denetimi" iş akışını yeniden etkinleştir veya elle çalıştır.
+- Değerlendirme senaryolarını [EVALUATION.md](EVALUATION.md) dosyasındaki ölçütlerle çalıştır ve sonucu aynı dosyadaki sonuç kaydına tarih ve sürümle yaz.
+- Yeni sürüm için `SKILL.md` içindeki `metadata.version` değerini artır, [CHANGELOG](CHANGELOG.md) dosyasına aynı numarayla `## x.y.z` başlığı ekle ve bölüme yayım tarihini yaz. Değişikliği `main` dalına birleştir, Doğrulama iş akışının geçtiğini gör, sonra `main` üzerindeki o commit'e aynı numarayla `v` etiketi koyup it:
+
+  ```sh
+  git fetch origin main
+  git tag -a v1.2.0 -m "KVKK Skill 1.2.0" origin/main
+  git push origin v1.2.0
+  ```
+
+  Yayın iş akışı etiketin `metadata.version` ile eşleştiğini ve CHANGELOG bölümünde "Yayımlanmadı" yazmadığını kontrol eder, `kvkk.zip`'i üretir ve yayını dosyasıyla birlikte oluşturur. Yayını GitHub arayüzünden yeni bir etiketle elle oluşturma: dosyasız yayın hemen “latest” olur ve iş akışı bitene kadar kurulum bağlantısı 404 döner. Etiketinde `-` bulunan sürümler ön sürüm olarak yayımlanır.
+- Hatalı veya eskimiş bir hukuki ifade görürsen resmî kaynağın bağlantısıyla sorun bildirimi aç. Örnekleri sentetik tut; gerçek kişi bilgilerini ve müvekkil belgelerini çıkar.
 
 ## Kaynaklar ve lisans
 
@@ -61,6 +109,8 @@ Hukuki değerlendirme olay tarihine ve somut olgulara göre yapılır. Süreler,
 
 Depodaki özgün içerik [MIT lisansı](LICENSE) ile paylaşılır. Bağlantısı verilen üçüncü taraf kaynakları kendi koşullarına tabidir.
 
-**English.** Turkish-language Agent Skill for Türkiye’s data protection law. Install the `skills/kvkk/` folder in Codex, Claude Code, or OpenCode. The release ZIP can also be uploaded to Claude. Use official sources to verify each case.
-
 Bu beceriyi kullandığınız çalışmalarda [KVKK Skill](https://github.com/hasanimer/kvkk-skill) bağlantısını paylaşarak atıf yapmanızı rica ederiz.
+
+## English
+
+Turkish-language Agent Skill for Türkiye’s Personal Data Protection Law (KVKK, Law No. 6698). It guides an AI assistant through compliance audits and document drafting, VERBİS registration, cross-border transfers and standard contract notifications, data subject requests, complaints to the Board, breach notification and administrative litigation, with sector notes for banking, telecom, education, the public sector, law firms, health, e-commerce and AI. It answers in the user's language, English included. Install the `skills/kvkk/` folder in Codex, Claude Code or OpenCode, or upload the release ZIP to Claude. The content is dated 20 November 2026; verify each case against official sources. Not legal advice.
