@@ -6,6 +6,7 @@ Yalnız standart kütüphane kullanır, ağa çıkmaz, dosya yazmaz.
 Örnekler:
   python3 sure_hesapla.py basvuru-cevap --ulasma 2026-03-02
   python3 sure_hesapla.py sikayet --basvuru 2026-03-02 --cevap-ogrenme 2026-03-20
+  python3 sure_hesapla.py sikayet --basvuru 2026-03-02 --cevap-tarihi 2026-03-25 --cevap-ogrenme 2026-04-20
   python3 sure_hesapla.py ihlal --ogrenme "2026-03-06 16:00"
   python3 sure_hesapla.py ss-bildirim --son-imza 2026-05-18 --tatil 2026-05-27,2026-05-28,2026-05-29,2026-05-30
   python3 sure_hesapla.py kurul-istem --teblig 2026-04-01
@@ -172,33 +173,44 @@ def basvuru_cevap(ulasma: date, tatiller: set[date]) -> Sonuc:
     )
 
 
-def sikayet(basvuru: date, cevap_ogrenme: date | None, tatiller: set[date]) -> Sonuc:
+def sikayet(basvuru: date, cevap_ogrenme: date | None, tatiller: set[date],
+            cevap_tarihi: date | None = None) -> Sonuc:
+    """2019/9: süresinde cevapta öğrenmeyi izleyen 30 gün; cevapsızlık veya geç cevapta başvurudan 60 gün."""
     cevap_suresi_sonu = takvim_gunu_ekle(basvuru, 30)
     ust_sinir = takvim_gunu_ekle(basvuru, 60)
-    aciklama = [
-        f"Veri sorumlusunun cevap süresi sonu: {yaz(cevap_suresi_sonu)}",
-        f"Başvurudan itibaren 60 günlük üst sınır: {yaz(ust_sinir)}",
-    ]
+    aciklama = [f"Veri sorumlusunun cevap süresi sonu: {yaz(cevap_suresi_sonu)}"]
     uyarilar: list[str] = []
+    if cevap_tarihi is not None and cevap_ogrenme is None:
+        cevap_ogrenme = cevap_tarihi
+        uyarilar.append("Cevabı öğrenme tarihi verilmedi; cevap tarihi öğrenme tarihi kabul edildi. Öğrenme delilini doğrula.")
     if cevap_ogrenme is None:
         son = ust_sinir
         kural = "Cevap yok: başvurudan itibaren 60 gün"
         tetikleyici = f"Başvuru: {yaz(basvuru)}, cevap yok"
         uyarilar.append(f"Şikâyet {yaz(cevap_suresi_sonu)} tarihinden önce yapılırsa cevap süresi dolmamış olur.")
-    elif cevap_ogrenme < basvuru:
-        raise SystemExit("Hata: cevabı öğrenme tarihi başvuru tarihinden önce olamaz.")
-    elif cevap_ogrenme <= cevap_suresi_sonu:
-        ogrenmeden = takvim_gunu_ekle(cevap_ogrenme, 30)
-        son = min(ogrenmeden, ust_sinir)
-        kural = "Süresinde cevap: öğrenmeden itibaren 30 gün ve her hâlde başvurudan itibaren 60 gün"
-        tetikleyici = f"Başvuru: {yaz(basvuru)}, cevabı öğrenme: {yaz(cevap_ogrenme)}"
-        aciklama.append(f"Öğrenmeden itibaren 30 gün: {yaz(ogrenmeden)}")
+    elif cevap_ogrenme < basvuru or (cevap_tarihi is not None and (cevap_tarihi < basvuru or cevap_ogrenme < cevap_tarihi)):
+        raise SystemExit("Hata: tarihler sırasız. Başvuru ≤ cevap tarihi ≤ cevabı öğrenme olmalı.")
     else:
-        son = ust_sinir
-        kural = "Geç cevap yeni süre başlatmaz: başvurudan itibaren 60 gün"
-        tetikleyici = f"Başvuru: {yaz(basvuru)}, cevabı öğrenme: {yaz(cevap_ogrenme)} (30 günden sonra)"
-        if cevap_ogrenme > ust_sinir:
-            uyarilar.append("Cevap 60 günlük üst sınırdan sonra öğrenilmiş. Şikâyet süresi dolmuş olabilir.")
+        olcut = cevap_tarihi if cevap_tarihi is not None else cevap_ogrenme
+        if cevap_tarihi is None:
+            uyarilar.append(
+                "Cevabın süresinde verilip verilmediği öğrenme tarihine göre belirlendi. Cevap tarihi farklıysa --cevap-tarihi ile yeniden hesapla."
+            )
+        tetikleyici = f"Başvuru: {yaz(basvuru)}, cevap: {yaz(olcut)}, cevabı öğrenme: {yaz(cevap_ogrenme)}"
+        if olcut <= cevap_suresi_sonu:
+            son = takvim_gunu_ekle(cevap_ogrenme, 30)
+            kural = "Süresinde cevap: cevabı öğrenmeyi izleyen 30 gün; bu hâlde başvurudan 60 günlük süre yoktur (2019/9)"
+            if son > ust_sinir:
+                uyarilar.append(
+                    "Kanun m.14/1 lafzı \"her hâlde başvuru tarihinden itibaren altmış gün\" der. Kurul 2019/9'da süresinde cevapta bu sınırın "
+                    f"bulunmadığını açıkladı. İhtiyatlı hareket için şikâyeti {yaz(ust_sinir)} tarihine kadar yap."
+                )
+        else:
+            son = ust_sinir
+            kural = "Geç cevap yeni süre başlatmaz: başvurudan itibaren 60 gün (2019/9)"
+            tetikleyici += " (cevap 30 günden sonra)"
+            if cevap_ogrenme > ust_sinir:
+                uyarilar.append("Cevap 60 günlük sürenin bitiminden sonra öğrenilmiş. Şikâyet süresi dolmuş olabilir.")
     uyarilar.extend(tatil_notu(son, tatiller))
     return Sonuc(
         ad="Kurula şikâyet",
@@ -392,9 +404,10 @@ def ayristirici() -> argparse.ArgumentParser:
     p = alt.add_parser("basvuru-cevap", parents=[ortak], help="m.13/2: başvuruya cevap, 30 gün")
     p.add_argument("--ulasma", required=True, type=tarih_oku)
 
-    p = alt.add_parser("sikayet", parents=[ortak], help="m.14/1: Kurula şikâyet, 30/60 gün")
+    p = alt.add_parser("sikayet", parents=[ortak], help="m.14/1 ve 2019/9: Kurula şikâyet, 30 veya 60 gün")
     p.add_argument("--basvuru", required=True, type=tarih_oku)
-    p.add_argument("--cevap-ogrenme", type=tarih_oku)
+    p.add_argument("--cevap-tarihi", type=tarih_oku, help="Veri sorumlusunun cevap verdiği tarih (YYYY-AA-GG)")
+    p.add_argument("--cevap-ogrenme", type=tarih_oku, help="Cevabın öğrenildiği tarih (YYYY-AA-GG)")
 
     p = alt.add_parser("ihlal", parents=[ortak], help="2019/10: ihlal bildirimi, 72 saat")
     p.add_argument("--ogrenme", required=True, type=an_oku)
@@ -428,7 +441,7 @@ def calistir(argv: list[str] | None = None) -> Sonuc:
     if args.komut == "basvuru-cevap":
         sonuc = basvuru_cevap(args.ulasma, tatiller)
     elif args.komut == "sikayet":
-        sonuc = sikayet(args.basvuru, args.cevap_ogrenme, tatiller)
+        sonuc = sikayet(args.basvuru, args.cevap_ogrenme, tatiller, args.cevap_tarihi)
     elif args.komut == "ihlal":
         sonuc = ihlal(args.ogrenme)
     elif args.komut == "ss-bildirim":

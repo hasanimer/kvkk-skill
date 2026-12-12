@@ -63,7 +63,7 @@ Bu iskeleti ticari sözleşme eki olarak kullan. m.9 için Kurulun standart söz
 
 - **Başvuru.** `[Veri sorumlusu]`, `[usule uygun kimlik/temsil ve iletişim alanı]`, `[somut işlem ve tarih]`, `[m.11 kapsamındaki ayrı talepler]`, `[yanıt ve teslim kanalı]`, `[ölçülü ekler]`. Usul için [başvuru akışını](basvuru-ihlal.md) kullan.
 - **Cevap.** `[Başvurunun alınma ve cevap tarihi]`, `[başvuru referansı]`, `[her talep için işlemin kapsamı, kabul veya gerekçeli ret, gerçekleştirilmiş adım ve tarih]`, `[varsa üçüncü tarafa bildirim]`, `[cevap ve başvuru kanalı]`. Üçüncü kişilerin verilerini gereksiz ifşa etmeden belgenin iletim sınırını açıkla. Süre ve gönderim delilini iç kayıtta tut.
-- **Şikâyet.** `[Kurula]`, `[Taraf ve temsil]`, `[ön başvuru ve teslim delili]`, `[cevap, öğrenme ve 30/60 hesabı]`, `[olay, karar ve mevzuat dayanağı]`, `[talep ve ek listesi]`. [Şikâyet ve yaptırım incelemesi](uyusmazlik.md).
+- **Şikâyet.** `[Kurula]`, `[Taraf ve temsil]`, `[ön başvuru ve teslim delili]`, `[cevap tarihi, öğrenme tarihi ve 2019/9'a göre 30 veya 60 günlük süre hesabı]`, `[olay, karar ve mevzuat dayanağı]`, `[talep ve ek listesi]`. [Şikâyet ve yaptırım incelemesi](uyusmazlik.md).
 
 ## İhlal bildirimi taslak bilgileri
 

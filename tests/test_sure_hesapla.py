@@ -28,9 +28,18 @@ class BasvuruVeSikayet(unittest.TestCase):
         sonuc = s.sikayet(date(2026, 3, 2), date(2026, 3, 20), BOS)
         self.assertTrue(sonuc.son_tarih.startswith("2026-04-19"))
 
-    def test_altmis_gun_ust_siniri_ogrenmeden_otuz_gunu_keser(self):
-        # 30. günde öğrenilen cevap: öğrenme + 30 = başvuru + 60
+    def test_otuzuncu_gun_cevabi_ogrenmeden_otuz_gun(self):
         sonuc = s.sikayet(date(2026, 3, 2), date(2026, 4, 1), BOS)
+        self.assertTrue(sonuc.son_tarih.startswith("2026-05-01"))
+
+    def test_suresinde_cevap_gec_ogrenilirse_altmis_gun_siniri_yok(self):
+        # 2019/9: süresinde cevapta başvurudan 60 günlük süre yoktur
+        sonuc = s.sikayet(date(2026, 3, 2), date(2026, 4, 20), BOS, cevap_tarihi=date(2026, 3, 25))
+        self.assertTrue(sonuc.son_tarih.startswith("2026-05-20"))
+        self.assertTrue(any("2026-05-01" in u for u in sonuc.uyarilar))
+
+    def test_cevap_tarihi_gec_ise_altmis_gun(self):
+        sonuc = s.sikayet(date(2026, 3, 2), date(2026, 4, 5), BOS, cevap_tarihi=date(2026, 4, 3))
         self.assertTrue(sonuc.son_tarih.startswith("2026-05-01"))
 
     def test_kirkinci_gun_cevabi_yeni_sure_baslatmaz(self):

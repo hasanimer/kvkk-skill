@@ -77,7 +77,7 @@ m.9/7: (a), (b) ve (c) bentleri kamu kurumlarının kamu hukukuna tabi faaliyetl
 |---|---|
 | m.13/2 | Veri sorumlusu talebi en kısa sürede ve en geç otuz gün içinde ücretsiz sonuçlandırır. Ayrıca maliyet gerekirse Kurul tarifesindeki ücret alınabilir. |
 | m.13/3 | Kabul veya gerekçeli ret. Cevap yazılı olarak veya elektronik ortamda bildirilir. |
-| m.14/1 | Ret, yetersiz cevap veya süresinde cevap verilmemesi hâlinde cevabı öğrenmeden itibaren otuz ve her hâlde başvurudan itibaren altmış gün içinde Kurula şikâyet. |
+| m.14/1 | Ret, yetersiz cevap veya süresinde cevap verilmemesi hâlinde cevabı öğrenmeden itibaren otuz ve her hâlde başvurudan itibaren altmış gün içinde Kurula şikâyet. Kurul 2019/9'da süresinde cevapta yalnız 30 günün, cevapsızlık ve geç cevapta başvurudan 60 günün işlediğini açıkladı; uygulama için [başvuru ve ihlal](basvuru-ihlal.md). |
 | m.14/2–3 | Başvuru yolu tüketilmeden şikâyet olmaz. Genel hükümlere göre tazminat hakkı saklıdır. |
 | m.15/3 | Veri sorumlusu Kurulun istediği bilgi ve belgeleri on beş gün içinde gönderir, gerektiğinde yerinde incelemeye imkân sağlar. Devlet sırrı hariçtir. |
 | m.15/4 | Şikâyetten itibaren altmış gün içinde cevap verilmezse talep reddedilmiş sayılır. |
