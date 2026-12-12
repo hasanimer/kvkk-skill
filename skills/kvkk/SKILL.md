@@ -23,7 +23,7 @@ Bir talep birden fazla iş akışına giriyorsa ilgili bölümlerin tümünü a�
 | Sözleşme, hukuki yükümlülük veya meşru menfaat gerekçesinin kurulması, envanter, VERBİS, imha, veri işleyen, yurt dışında yerleşik veri sorumlusu, temsilci ve irtibat kişisi | [Temel uyum](references/uyum.md) |
 | Aydınlatma metni hazırlama veya denetleme, katmanlı sunum ve bildirim zamanı | [Aydınlatma iş akışı](references/aydinlatma.md) |
 | Aydınlatma metni örnekleri veya sektöre göre doldurulabilir iskelet | [Yayımlanmış örnekler](references/aydinlatma-ornekleri.md) · [Taslaklar](references/aydinlatma-taslaklari.md) |
-| Hangi işleme şartının uygulanacağı ve rızanın gerekip gerekmediği, rızanın geçerliliği, ispatı, geri alınması veya rıza metni | [Açık rıza](references/acik-riza.md) |
+| Hangi işleme şartının uygulanacağı ve rızanın gerekip gerekmediği, rızanın geçerliliği, ispatı, geri alınması veya rıza metni | [Açık rıza](references/acik-riza.md) · [Temel uyum](references/uyum.md) (sözleşme, hukuki yükümlülük, meşru menfaat testleri) |
 | m.12 teknik ve idari tedbirlerin yeterliliği, özel nitelikli veri için ek önlemler, ihlal sonrası kök neden | [Veri güvenliği](references/veri-guvenligi.md) |
 | Uyum projesi ve eğitimi, iş birimi ve sistem incelemesi, saklama ve imha matrisi, bulgu ve düzeltme planı | [Uyum denetimi](references/denetim.md) |
 | Çalışan denetimi, çerez ve e-ticaret, sağlık, yapay zekâ, kamera, pazarlama, ticari ileti ve İYS, üye veya müşteri biyometrisi | [Sektörler ve kullanım senaryoları](references/sektorler.md) |

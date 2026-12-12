@@ -55,7 +55,7 @@ Bu özetlerden iki çalışma kuralı çıkar:
 - Belgeyi küçült, kaldırma: tek sayfalık yetki tablosu, kısa güvenlik ve olay talimatı, imzalı gizlilik taahhüdü, tarihli eğitim kaydı, sağlayıcı sözleşmesi.
 - BT dışarıdan alınıyorsa sağlayıcıyı kanıt toplamaya dâhil et. m.12/2 müşterek sorumluluktur, veri sorumlusunun sorumluluğunu kaldırmaz.
 - 2018/10 metninde ölçeğe göre istisna yoktur. Küçük klinik, eczane, muhasebe veya İK bürosunda sağlık, biyometrik veya ceza mahkûmiyeti verisi varsa 2. bölümün son sütununu eksiksiz uygula.
-- Sicile kayıt bildirimi kişisel veri güvenliğine ilişkin alınan tedbirleri içerir (Kanun m.16/3(e), Veri Sorumluları Sicili Hakkında Yönetmelik m.9/1(f)) ve değişiklik derhâl bildirilir (m.16/4). VERBİS yükümlüsünde sicildeki tedbir beyanını fiilî kanıtla karşılaştır. Güncel tedbir seçeneklerini [resmî kaynaklardaki](kaynaklar.md) VERBİS bağlantısından aç, ezberden yazma.
+- Sicile kayıt bildirimi kişisel veri güvenliğine ilişkin alınan tedbirleri içerir (Kanun m.16/3(e), Veri Sorumluları Sicili Hakkında Yönetmelik m.9/1(f)) ve değişiklik derhâl bildirilir (m.16/4). Sicil Yönetmeliği m.13/1 bunu değişikliğin meydana geldiği tarihten itibaren yedi gün içinde VERBİS üzerinden bildirim olarak somutlaştırır ([Temel uyum](uyum.md)). VERBİS yükümlüsünde sicildeki tedbir beyanını fiilî kanıtla karşılaştır. Güncel tedbir seçeneklerini [resmî kaynaklardaki](kaynaklar.md) VERBİS bağlantısından aç, ezberden yazma.
 
 ## 5. Çıktı
 

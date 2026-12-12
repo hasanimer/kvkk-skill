@@ -83,7 +83,7 @@ m.9/7: (a), (b) ve (c) bentleri kamu kurumlarının kamu hukukuna tabi faaliyetl
 | m.15/4 | Şikâyetten itibaren altmış gün içinde cevap verilmezse talep reddedilmiş sayılır. |
 | m.15/5 | Kurulun giderim kararı tebliğden itibaren gecikmeksizin ve en geç otuz gün içinde yerine getirilir. |
 | m.15/6–7 | Yaygın ihlalde ilke kararı. Telafisi güç veya imkânsız zarar ve açık hukuka aykırılıkta işlemenin veya yurt dışına aktarımın durdurulması. |
-| m.16/2, 4 | İşlemeye başlamadan önce sicile kayıt. Kurul objektif ölçütlerle istisna getirebilir. Bildirilen bilgilerdeki değişiklik derhâl bildirilir. |
+| m.16/2, 4 | İşlemeye başlamadan önce sicile kayıt. Kurul objektif ölçütlerle istisna getirebilir. Bildirilen bilgilerdeki değişiklik derhâl bildirilir (uygulama süresi Sicil Yönetmeliği m.13/1: yedi gün, bkz. [Temel uyum](uyum.md)). |
 
 ## Suç ve kabahat
 

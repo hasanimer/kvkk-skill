@@ -6,7 +6,7 @@ Bu dosyayı bir yargı kararına dayanmak, tazminat davasının görevli mahkeme
 
 ## Kararı kullanmadan önce
 
-- Künyeyi olduğu gibi aktar. Aşağıdaki künyeler içerik tarihinde resmî metinden veya Kararlar Bilgi Bankası kaydından okundu. Listede olmayan bir kararı hafızadan yazma. Önce Anayasa Mahkemesi Kararlar Bilgi Bankasında veya Adalet Bakanlığı içtihat servisinde (Yargıtay, Danıştay) ara, metni aç, sonra kullan.
+- Künyeyi olduğu gibi aktar. Aşağıdaki künyeler içerik tarihinde resmî metinden veya Kararlar Bilgi Bankası kaydından okundu. Listede olmayan bir kararı hafızadan yazma. Unutulma hakkı, arama motoru ve basın yayınına ilişkin doğrulanmış AYM ve Yargıtay kararları [Unutulma hakkı](unutulma-ifade.md) dosyasındadır. Önce Anayasa Mahkemesi Kararlar Bilgi Bankasında veya Adalet Bakanlığı içtihat servisinde (Yargıtay, Danıştay) ara, metni aç, sonra kullan.
 - Kararın tarihini olay tarihiyle karşılaştır. 2013 ve 2015 tarihli Danıştay kararları 6698 sayılı Kanun yürürlüğe girmeden verildi. Özel nitelikli veriye ilişkin kararlar m.6'nın 2024 değişikliğinden önceki metnine dayanır. Güncel m.6 şartlarını [Kanun özeti](kanun-ozeti.md) üzerinden ayrıca uygula.
 - Bireysel başvuru kararı somut olaydaki ihlali tespit eder. Tek cümlelik özeti genel kural gibi sunma. Olayın belirleyici olgusunu (bilgilendirme var mı, kanuni dayanak var mı, daha hafif araç var mı) kullanıcının olayıyla eşleştir.
 - (†) işaretli satırlar yalnız Bilgi Bankasının konu özeti ve sonuç etiketinden doğrulandı. Konu özeti başvurucunun iddiasını aktarır. Hangi hakkın hangi gerekçeyle ihlal edildiğini dilekçede veya görüşte kullanmadan önce karar metninden oku.
