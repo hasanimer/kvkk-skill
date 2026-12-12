@@ -1,0 +1,21 @@
+{
+  "name": "kvkk-skill",
+  "description": "6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) için Türkçe Agent Skill.",
+  "owner": {
+    "name": "hasanimer",
+    "url": "https://github.com/hasanimer"
+  },
+  "plugins": [
+    {
+      "name": "kvkk",
+      "source": "./",
+      "description": "KVKK uyumu için kaynaklı inceleme ve belge taslağı: aydınlatma metni, açık rıza, VERBİS, yurt dışına aktarım, ilgili kişi başvurusu, Kurula şikâyet, veri ihlali ve süre hesabı. Turkish data protection law (KVKK, Law No. 6698).",
+      "version": "1.2.0",
+      "license": "MIT",
+      "homepage": "https://github.com/hasanimer/kvkk-skill",
+      "repository": "https://github.com/hasanimer/kvkk-skill",
+      "keywords": ["kvkk", "6698", "kisisel-veri", "verbis", "data-protection", "privacy", "turkish-law", "legal"],
+      "category": "legal"
+    }
+  ]
+}

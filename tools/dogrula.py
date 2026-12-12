@@ -125,6 +125,22 @@ def main() -> int:
     elif surum and not re.search(rf"^## {re.escape(surum)}[ \t]*$", degisiklikler.read_text(encoding="utf-8"), re.M):
         hatalar.append(f"CHANGELOG.md: '## {surum}' başlığı yok (başlık sürümle birebir aynı olmalı)")
 
+    pazar = KOK / ".claude-plugin" / "marketplace.json"
+    if pazar.exists():
+        import json
+
+        try:
+            eklentiler = json.loads(pazar.read_text(encoding="utf-8")).get("plugins", [])
+        except ValueError as hata:
+            hatalar.append(f".claude-plugin/marketplace.json: geçersiz JSON ({hata})")
+            eklentiler = []
+        for eklenti in eklentiler:
+            if eklenti.get("name") == BECERI.name and eklenti.get("version") not in (None, surum):
+                hatalar.append(
+                    f".claude-plugin/marketplace.json: {BECERI.name} sürümü {eklenti.get('version')!r}, "
+                    f"SKILL.md metadata.version {surum!r} ile aynı olmalı"
+                )
+
     for hata in hatalar:
         print(f"HATA  {hata}")
     if hatalar:
