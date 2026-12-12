@@ -39,6 +39,18 @@ Paket Markdown dosyalarından ve yalnız standart kütüphane kullanan isteğe b
 | OpenCode | `kvkk/` klasörünü `.opencode/skills/` veya `~/.config/opencode/skills/` altına yerleştir. | “`kvkk` becerisini kullan” de. |
 | Claude web ve Cowork | [kvkk.zip](https://github.com/hasanimer/kvkk-skill/releases/latest/download/kvkk.zip) dosyasını **Customize → Skills → Create skill → Upload a skill** yoluyla yükle. | Sohbette “KVKK becerisini kullan” de. |
 
+Claude Code 2.1.275 ve sonrasında eklenti olarak tek adımda kurabilirsin. Depo aynı zamanda bir eklenti pazar yeridir (`.claude-plugin/marketplace.json`):
+
+```text
+/plugin install kvkk --marketplace hasanimer/kvkk-skill
+```
+
+Codex, Claude Code, OpenCode ve diğer ajanlar için [skills](https://skills.sh/) aracıyla da kurabilirsin. Araç yüklü ajanları algılar, hangisine kurulacağını sorar:
+
+```sh
+npx skills add hasanimer/kvkk-skill
+```
+
 Güncel GitHub CLI ile kullanıcı düzeyinde de kurabilirsin:
 
 ```sh
