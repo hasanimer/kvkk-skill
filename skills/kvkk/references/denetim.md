@@ -1,5 +1,7 @@
 # KVKK uyum denetimi ve düzeltme planı
 
+İçerik tarihi: 2026-11-20.
+
 ## Kapsam ve kanıt toplama
 
 1. İncelenen tüzel kişileri, iş birimlerini, sistemleri, siteleri, dönemi ve tedarikçileri belirle. Grup şirketlerinin veri akışında her tüzel kişinin rolünü ve paylaşımın dayanağını ayrı göster. Kapsam dışı kalan süreçleri belirt.
@@ -11,7 +13,7 @@
 | Süreç | Kanıt örnekleri | Karşılaştırma |
 |---|---|---|
 | Toplama ve şeffaflık | Veri giriş alanları, aydınlatma sürümleri, sunum tarihi, rıza/geri alma kayıtları | Formun her alanı belirli amaç ve somut dayanakla eşleşiyor mu? Sunum toplama sırasında mı? |
-| Güvenlik ve özel nitelikli veri | Rol matrisi, çalışan ayrılış işlemi, erişim incelemesi, çok faktörlü kimlik doğrulama, log ve yedek geri dönüş testleri, 2018/10 tedbir kayıtları | Yetki ve saklama politika ile fiilî ayarlarda uyumlu mu? Yüksek riskli erişim izlenebiliyor mu? |
+| Güvenlik ve özel nitelikli veri ([kontrol listesi](veri-guvenligi.md)) | Rol matrisi, çalışan ayrılış işlemi, erişim incelemesi, çok faktörlü kimlik doğrulama, log ve yedek geri dönüş testleri, 2018/10 tedbir kayıtları | Yetki ve saklama politika ile fiilî ayarlarda uyumlu mu? Yüksek riskli erişim izlenebiliyor mu? |
 | Tedarikçi ve aktarım | Sözleşme, işleme eki, alt işleyen listesi, erişim ülkeleri, ağ ve sistem şeması, sözleşme bildirim delili | Aktarım haritası, tedarikçi beyanı, uygulama ve kullanılan güvenceyi doğruluyor mu? |
 | Saklama ve imha | Kayıt bazlı süre matrisi, mevzuat dayanağı, imha çizelgesi, olay/uyuşmazlık için geçici saklama kararı | Üretim, yedek, çıktı ve tedarikçi kopyaları aynı plana dâhil mi? |
 | Başvuru ve ihlal | Maskelenmiş örnek dosya, olay çizelgesi, teslim kaydı, test/tatbikat | Tetikleyici, sorumlu, süre ve yapılan işlemin delili görülebiliyor mu? |

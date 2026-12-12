@@ -1,5 +1,7 @@
 # Aydınlatma metni hazırlama ve inceleme
 
+İçerik tarihi: 2026-11-20.
+
 **Taslak** isteniyorsa gerçek veri akışını tablolayıp ilgili kişinin okuyacağı metni üret. **Denetim** isteniyorsa önceki ifadeyi, kanıtı, hukuki dayanağı ve somut düzeltmeyi eşleştir. **Örnek** isteniyorsa [açıklamalı örnekleri](aydinlatma-ornekleri.md) kullan. Birden çok faaliyet için tek metin istense bile hedef grupları ve amaçları açıkça ayır. Gerektiğinde kısa bildirim ile ayrıntılı metni birlikte hazırla.
 
 ## Önce faaliyeti çöz
@@ -19,18 +21,20 @@ Elde etme yönteminde somut kanalı ve otomatik, kısmen otomatik ya da veri kay
 | Durum | Metnin sunulacağı an | Örnek ispat kaydı |
 |---|---|---|
 | Veri ilgili kişiden elde ediliyor | Verinin elde edilmesi sırasında. Formda göndermeden, kamera alanında kayıt kapsamına girmeden, telefon görüşmesinde ilgili veri elde edilirken bilgilendirmeyi erişilebilir kıl. | Kullanıcıya gösterilen sürüm ve ekran, çağrı anonsu veya levhanın konum ve tarih kaydı. |
-| Veri ilgili kişiden elde edilmiyor | Elde etmeden itibaren makul sürede. İletişim için kullanılacaksa ilk iletişimde, aktarılacaksa en geç ilk aktarım sırasında Tebliğ m.6'yı uygula. Olayda uygulanabilir ilk zamanı kaydet. | Kaynağın ve edinmenin tarihi, ilk iletişim veya ilk aktarım kaydı, sunulan metnin sürümü. |
+| Veri ilgili kişiden elde edilmiyor | Elde etmeden itibaren makul sürede. İletişim için kullanılacaksa ilk iletişimde, aktarılacaksa en geç ilk aktarım sırasında Aydınlatma Tebliği m.6'yı uygula. Olayda uygulanabilir ilk zamanı kaydet. "Makul süre" için gün sayısı uydurma; gecikmeyi olayın gerekçesiyle değerlendir. | Kaynağın ve edinmenin tarihi, ilk iletişim veya ilk aktarım kaydı, sunulan metnin sürümü. |
 | Yeni işleme amacı | Yeni amaçla işleme başlamadan önce o amaca ilişkin aydınlatma. | Yeni amaç, dayanak, yayın/sunum tarihi ve değişen metin bölümü. |
 
 Katmanlı sunumda ilk ekranda veya levhada kim, hangi faaliyeti ve hangi amaçla yürütüyor sorularını cevapla. Ayrıntılı, faaliyete özgü metne doğrudan bağlantı, QR veya uygun erişilebilir kanal ver. Genel gizlilik politikasına yönlendirmekle yetinme. İlk katmanı, ayrıntı bağlantısını ve varsa geri dönüp tercih değiştirme yolunu gerçek kullanıcı akışında kontrol et. İspat veri sorumlusuna aittir. Gerekli kayıtları ölçülü tut. [Kurumun aydınlatma duyurusu](https://www.kvkk.gov.tr/Icerik/6765/AYDINLATMA-YUKUMLULUGUNUN-YERINE-GETIRILMESI-HAKKINDA-KAMUOYU-DUYURUSU).
 
 ## Açık rıza kontrolü
 
+Rızanın gerekliliği, geçerlilik unsurları, geri alma ve rıza metni iskeleti için [açık rıza akışını](acik-riza.md) aç.
+
 - Aydınlatma, rızaya veya başka koşula dayalı işleme bakımından kural olarak ayrı bir yükümlülüktür. Uygulanabilir istisna iddiasında m.28'in somut şartı ve kapsamını değerlendir. Kayıt istisnasını otomatik aydınlatma istisnası sayma.
 - Rıza gerekiyorsa aydınlatma ile özgür, bilgilendirilmiş ve belirli amaca özgü rıza beyanını ayrı düzenle. Aynı sayfada ayrı başlıklar ve ayrı beyanlar kullan. Bilgilendirmenin ispatı için okunma veya bilgi edinmeye ilişkin kayıt tutulabilir. Aydınlatmaya onay veya rıza isteme. Rıza için seçimi, gerektiğinde amaç bazında ayırmayı, geri alma yolunu ve asıl hizmetin koşullarını göster. Rıza dışındaki geçerli şartla yürütülen işleme sırf belge var diye rıza ekleme. [2026/347 sayılı ilke kararı](https://www.kvkk.gov.tr/Icerik/8710/veri-sorumlulari-tarafindan-acik-riza-ve-aydinlatma-metinlerinin-ayri-ayri-duzenlenmesi-gerektigi-hakkinda-kisisel-verileri-koruma-kurulunun-18-02-2026-tarihli-ve-2026-347-sayili-ilke-kararina-iliskin-kamuoyu-duyurusu).
 
 ## Çıktıyı tamamla
 
-- **Taslakta** veri sorumlusu ve varsa temsilci, belirli amaçlar, aktarımın kimlere ve hangi amaçla yapılabileceği, toplama yöntemi, hukuki sebep ve m.11 kapsamındaki haklar bulunsun. İlgili kişinin hakları nasıl ve nereye yöneltebileceğini geçerli kanallarla göster. Kamuya sunulacak metni kısa, anlaşılır ve hedef gruba uygun yaz. Saklama ve güvenlik gibi yararlı ek bilgileri işleme uygunsa ver. Belge içinde yalnız gerekli, doğrulanmış ifadeler olsun.
-- **Denetimde** `Bulgu | Görülen ifade veya kanıt | Dayanak | Düzeltme | Yayın/uygulama kanıtı` kullan. Eksik somut dayanak, alıcı ve amaç eşleşmesi, rızayla birleşen aydınlatma, geç sunum ve çelişen form alanlarını önce ele al. Metni, form alanları ve kısa bildirim, fiilî paylaşım veya teknoloji ayarı, açık rıza ve sicil beyanıyla karşılaştır. Yalnız metin incelendiğinde fiilî uygulamayı doğrulanmış sayma.
-- **Teslimde** kullanıcıya sunulacak taslak ile kurum içi doğrulama notunu ayır. Doğrulanmamış alıcı, aktarım yöntemi, süre veya dayanak varsa metni doldurulabilir taslak olarak etiketle. Sunum yeri, zamanı ve sürümü ile eksik kanıtı iç notta göster. [Sektöre göre taslaklar](aydinlatma-taslaklari.md) · [Açıklamalı örnekler](aydinlatma-ornekleri.md).
+- **Taslakta** veri sorumlusu ve varsa temsilci, belirli amaçlar, aktarımın kimlere ve hangi amaçla yapılabileceği, toplama yöntemi, hukuki sebep ve m.11 kapsamındaki haklar bulunsun. İlgili kişinin hakları nasıl ve nereye yöneltebileceğini geçerli kanallarla göster. Hakları m.11'e atıfla kısa biçimde yaz. Tam dökümü yalnız kullanıcı isterse veya katmanlı sunumun ayrıntı katmanında ver (2026/347, [taslaklar](aydinlatma-taslaklari.md)). Kamuya sunulacak metni kısa, anlaşılır ve hedef gruba uygun yaz. Saklama ve güvenlik gibi yararlı ek bilgileri işleme uygunsa ver. Belge içinde yalnız gerekli, doğrulanmış ifadeler olsun.
+- **Denetimde** `Bulgu | Görülen ifade veya kanıt | Dayanak | Düzeltme | Yayın/uygulama kanıtı` kullan. Haklara m.11 atfıyla kısa yer veren ve çalışan bir başvuru kanalı gösteren metni eksik sayma. Eksik somut dayanak, alıcı ve amaç eşleşmesi, rızayla birleşen aydınlatma, geç sunum ve çelişen form alanlarını önce ele al. Metni, form alanları ve kısa bildirim, fiilî paylaşım veya teknoloji ayarı, açık rıza ve sicil beyanıyla karşılaştır. Yalnız metin incelendiğinde fiilî uygulamayı doğrulanmış sayma.
+- **Teslimde** kullanıcıya sunulacak taslak ile kurum içi doğrulama notunu ayır. Doğrulanmamış alıcı, aktarım yöntemi, süre, dayanak veya teknik ayar (ör. ses kaydının kapalı olması) varsa metni doldurulabilir taslak olarak etiketle. Doğrulanmamış ifadeyi yayımlanacak metinde yer tutucuyla göster; koşullu uyarıyı cümlenin yanına değil iç nota yaz. Sunum yeri, zamanı ve sürümü ile eksik kanıtı iç notta göster. [Sektöre göre taslaklar](aydinlatma-taslaklari.md) · [Açıklamalı örnekler](aydinlatma-ornekleri.md).

@@ -1,5 +1,7 @@
 # Aydınlatma metni örnekleri
 
+İçerik tarihi: 2026-11-20.
+
 Bu kataloğu benzer bir metnin düzenini incelemek ve taslaktaki eksikleri bulmak için kullan. Veri sorumlusunun kendi işleme envanteri, toplama kanalı, amacı, somut hukuki dayanağı ve aktarımı metnin içeriğini belirler. Örneklerin çevrim içi form, kamera levhası ve diğer uygulama noktalarındaki sunumunu ayrıca doğrula. Taslak düzeni için [sektörel iskeletlere](aydinlatma-taslaklari.md) bak.
 
 ## Kurumun yayımladığı ölçütler ve şablonlar
@@ -35,6 +37,6 @@ Bu örneklerdeki süreçleri, büronun gerçek çalışma düzenini ve veri akı
 
 ## Yayın öncesi son karşılaştırma
 
-1. Her süreç için `ilgili kişi ve veri → elde etme yöntemi → işleme amacı ve somut dayanak → varsa aktarım alıcısı ve amacı` zincirini kur. Veri sorumlusunun ve varsa temsilcisinin kimliğini, m.11 haklarını ve erişilebilir başvuru yolunu ekle. [Aydınlatma Tebliği](https://www.kvkk.gov.tr/Icerik/4132/aydinlatma-yukumlulugunun-yerine-getirilmesinde-uyulacak-usul-ve-esaslar-hakkinda-teblig) · [2022/545 sayılı Kurul kararı özeti](https://www.kvkk.gov.tr/Icerik/7565/2022-545).
-2. Veri toplanan noktada ilk katmanı ve ayrıntılı metne erişimi kontrol et. Aydınlatmanın sunulduğu tarih veya sürümü kayıt altına al. Verinin ilgili kişiden elde edilmediği durumda Tebliğ m.6’daki makul süre, ilk iletişim ve ilk aktarım kurallarını olaya göre uygula.
+1. Her süreç için `ilgili kişi ve veri → elde etme yöntemi → işleme amacı ve somut dayanak → varsa aktarım alıcısı ve amacı` zincirini kur. Veri sorumlusunun ve varsa temsilcisinin kimliğini, m.11 kapsamındaki haklara kısa atfı ve erişilebilir başvuru yolunu ekle. Hakların tam dökümünü yalnız kullanıcı isterse veya katmanlı sunumun ayrıntı katmanında ver. 2026/347 sayılı İlke Kararı m.11'in tamamının metne aktarılmasını gereksiz uzunluk örneği sayar ([haklar paragrafı](aydinlatma-taslaklari.md)). [Aydınlatma Tebliği](https://www.kvkk.gov.tr/Icerik/4132/aydinlatma-yukumlulugunun-yerine-getirilmesinde-uyulacak-usul-ve-esaslar-hakkinda-teblig) · [2022/545 sayılı Kurul kararı özeti](https://www.kvkk.gov.tr/Icerik/7565/2022-545).
+2. Veri toplanan noktada ilk katmanı ve ayrıntılı metne erişimi kontrol et. Aydınlatmanın sunulduğu tarih veya sürümü kayıt altına al. Verinin ilgili kişiden elde edilmediği durumda Aydınlatma Tebliği m.6’daki makul süre, ilk iletişim ve ilk aktarım kurallarını olaya göre uygula.
 3. Açık rıza gerekiyorsa seçim ve geri alma sürecini ayrı tasarla. Farklı bir hukuki dayanakla yürütülen işlemin aydınlatmasını açık rıza seçimine bağlama. Web formu, çerez paneli ve fiziksel levhanın metinle aynı süreci gösterdiğini doğrula.
