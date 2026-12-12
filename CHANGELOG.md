@@ -4,7 +4,7 @@ Sürüm numarası `skills/kvkk/SKILL.md` içindeki `metadata.version` ile aynıd
 
 ## 1.2.0
 
-Yayımlanmadı. Etiket itildiğinde `kvkk.zip` kendiliğinden üretilir.
+Yayım tarihi: 2026-12-12.
 
 ### Eklenenler
 - `references/kanun-ozeti.md`: 6698 sayılı Kanunun yürürlükteki m.4, m.5/2, m.6/3, m.8, m.9, m.10–18 ve m.28 hükümlerinin bent bazında iskeleti. 20.11.2026 tarihinde Mevzuat Bilgi Sistemindeki konsolide metinle karşılaştırıldı.
