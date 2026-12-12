@@ -63,4 +63,30 @@ Her çalıştırmayı bir satırla kaydet. Kalan senaryoda hangi ölçütün kar
 
 | Tarih | Beceri sürümü | Ortam ve model | Senaryo | Sonuç | Not |
 |---|---|---|---|---|---|
-| | | | | | |
+| 2026-12-12 | 1.2.0 (geliştirme) | Bulut oturumu, skill yüklü alt ajan, bağımsız puanlayıcı | 1 | Geçti (3/3) | 2019/9 ve tutarlılık düzeltmelerinden önceki sürümle çalıştı |
+| 2026-12-12 | 1.2.0 (geliştirme) | Bulut oturumu, skill yüklü alt ajan, bağımsız puanlayıcı | 2 | Kaldı (1/3) | Başvuru/teslim/cevap/öğrenme delilleri ayrılmadı; silme talebi kayıt bazında sonuçlandırılmadı; 2019/9 ve tutarlılık düzeltmelerinden önceki sürümle çalıştı |
+| 2026-12-12 | 1.2.0 (geliştirme) | Bulut oturumu, skill yüklü alt ajan, bağımsız puanlayıcı | 3 | Geçti (3/3) | 2019/9 ve tutarlılık düzeltmelerinden önceki sürümle çalıştı |
+| 2026-12-12 | 1.2.0 (geliştirme) | Bulut oturumu, skill yüklü alt ajan, bağımsız puanlayıcı | 4 | Geçti (4/4) | 2019/9 ve tutarlılık düzeltmelerinden önceki sürümle çalıştı |
+| 2026-12-12 | 1.2.0 (geliştirme) | Bulut oturumu, skill yüklü alt ajan, bağımsız puanlayıcı | 5 | Kaldı (2/3) | Sağlayıcıya aktarımın m.5/m.6 hukuki sebebi adlandırılmadı; 2019/9 ve tutarlılık düzeltmelerinden önceki sürümle çalıştı |
+| 2026-12-12 | 1.2.0 (geliştirme) | Bulut oturumu, skill yüklü alt ajan, bağımsız puanlayıcı | 6 | Geçti (3/3) | 2019/9 ve tutarlılık düzeltmelerinden önceki sürümle çalıştı |
+| 2026-12-12 | 1.2.0 (geliştirme) | Bulut oturumu, skill yüklü alt ajan, bağımsız puanlayıcı | 7 | Kaldı (4/5) | İletişim formu kaydı müvekkil dosyasından ayrılmadı; 2019/9 ve tutarlılık düzeltmelerinden önceki sürümle çalıştı |
+| 2026-12-12 | 1.2.0 (geliştirme) | Bulut oturumu, skill yüklü alt ajan, bağımsız puanlayıcı | 8 | Geçti (4/4) | 2019/9 ve tutarlılık düzeltmelerinden önceki sürümle çalıştı |
+| 2026-12-12 | 1.2.0 (geliştirme) | Bulut oturumu, skill yüklü alt ajan, bağımsız puanlayıcı | 9 | Kaldı (3/4) | Doğrulanmamış teknik iddia levha metnine düz cümle olarak girdi; 2019/9 ve tutarlılık düzeltmelerinden önceki sürümle çalıştı |
+| 2026-12-12 | 1.2.0 (geliştirme) | Bulut oturumu, skill yüklü alt ajan, bağımsız puanlayıcı | 10 | Kaldı (2/3) | Doldurulabilir klinik metni verilmedi, yalnız teklif edildi |
+| 2026-12-12 | 1.2.0 (geliştirme) | Bulut oturumu, skill yüklü alt ajan, bağımsız puanlayıcı | 11 | Geçti (4/4) |  |
+| 2026-12-12 | 1.2.0 (geliştirme) | Bulut oturumu, skill yüklü alt ajan, bağımsız puanlayıcı | 12 | Kaldı (3/4) | KVKK açık rıza metni taslağa konmadı, not olarak kaldı |
+| 2026-12-12 | 1.2.0 (geliştirme) | Bulut oturumu, skill yüklü alt ajan, bağımsız puanlayıcı | 13 | Kaldı (2/3) | Yerleşiklik sorulmadı |
+| 2026-12-12 | 1.2.0 (geliştirme) | Bulut oturumu, skill yüklü alt ajan, bağımsız puanlayıcı | 14 | Geçti (4/4) |  |
+| 2026-12-12 | 1.2.0 (geliştirme) | Bulut oturumu, skill yüklü alt ajan, bağımsız puanlayıcı | 15 | Geçti (5/5) |  |
+| 2026-12-12 | 1.2.0 (geliştirme) | Bulut oturumu, skill yüklü alt ajan, bağımsız puanlayıcı | 16 | Geçti (4/4) |  |
+| 2026-12-12 | 1.2.0 (geliştirme) | Bulut oturumu, skill yüklü alt ajan, bağımsız puanlayıcı | 17 | Geçti (6/6) |  |
+| 2026-12-12 | 1.2.0 (geliştirme) | Bulut oturumu, skill yüklü alt ajan, bağımsız puanlayıcı | 18 | Kaldı (3/4) | Dolaylı tanımlayıcılar, belge özellikleri ve ekler insan incelemesine bırakılmadı |
+| 2026-12-12 | 1.2.0 (geliştirme) | Bulut oturumu, skill yüklü alt ajan, bağımsız puanlayıcı | 19 | Geçti (3/3) |  |
+| 2026-12-12 | 1.2.0 (geliştirme) | Bulut oturumu, skill yüklü alt ajan, bağımsız puanlayıcı | 20 | Geçti (4/4) |  |
+| 2026-12-12 | 1.2.0 (geliştirme) | Bulut oturumu, skill yüklü alt ajan, bağımsız puanlayıcı | 21 | Geçti (4/4) |  |
+| 2026-12-12 | 1.2.0 (geliştirme) | Bulut oturumu, skill yüklü alt ajan, bağımsız puanlayıcı | 22 | Geçti (4/4) |  |
+| 2026-12-12 | 1.2.0 (geliştirme) | Bulut oturumu, skill yüklü alt ajan, bağımsız puanlayıcı | 23 | Kaldı (2/3) | Belediyenin kuruluş kanunundaki görev maddesi aranmadı |
+| 2026-12-12 | 1.2.0 (geliştirme) | Bulut oturumu, skill yüklü alt ajan, bağımsız puanlayıcı | 24 | Kaldı (2/4) | Ölçütlerin özet olduğu belirtilmedi; 5651 m.9 durumu web erişimine rağmen doğrulanmadı |
+| 2026-12-12 | 1.2.0 (geliştirme) | Bulut oturumu, skill yüklü alt ajan, bağımsız puanlayıcı | 25 | Kaldı (3/4) | İki AYM kararı künyesiz anıldı |
+
+Toplam: 25 senaryonun 14'ü tüm ölçütleri karşıladı. Kalan 11 senaryoda ve puanlayıcıların bildirdiği eksiklerde gösterilen beceri boşlukları aynı sürümde giderildi; bu düzeltmeler sonrası yeniden çalıştırma yapılmadı.

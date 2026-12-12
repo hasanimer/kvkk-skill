@@ -410,7 +410,8 @@ def ayristirici() -> argparse.ArgumentParser:
     p.add_argument("--cevap-ogrenme", type=tarih_oku, help="Cevabın öğrenildiği tarih (YYYY-AA-GG)")
 
     p = alt.add_parser("ihlal", parents=[ortak], help="2019/10: ihlal bildirimi, 72 saat")
-    p.add_argument("--ogrenme", required=True, type=an_oku)
+    p.add_argument("--ogrenme", required=True, type=an_oku,
+                   help="Veri sorumlusunun ihlali öğrendiği an, Türkiye saati: \"YYYY-AA-GG SS:DD\" (örnek: \"2026-03-06 16:00\")")
 
     p = alt.add_parser("ss-bildirim", parents=[ortak], help="m.9/5: standart sözleşme bildirimi, 5 iş günü")
     p.add_argument("--son-imza", required=True, type=tarih_oku)

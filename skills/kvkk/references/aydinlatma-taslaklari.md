@@ -34,7 +34,7 @@ Talebe uyan taslağı [iş akışıyla](aydinlatma.md) birlikte kullan. Köşeli
 
 Referans kişisinin bilgisi adaydan alınıyorsa referans kişisinin aydınlatmasını kendi işlemine göre hazırla. Aday havuzuna alma, referans kontrolü ve işe alınan adayın özlük dosyasına aktarımı ayrı olgular olarak yaz. Saklama süresi belirtiliyorsa gerçek tetikleyiciyi ve dayanağı kullan.
 
-**Referansa ilk iletişim.** “[Veri sorumlusu] olarak [başvuru kanalı veya başka doğrulanmış kaynak] üzerinden referans kişisi olarak belirtildiniz. [İletişim bilgileriniz ve alınan görüşme notu], [yöntem] ile [referans kontrolüne özgü amaç] için [ilgili m.5/6 bendi] kapsamında işlenir. Alıcılar ve haklarınız için [ilk iletişimde bildirilen bilgi ve ayrıntılı metne erişim yolu].” Önceden bir aktarım varsa Aydınlatma Tebliği m.6 kapsamındaki zamanını ayrıca kontrol et.
+**Referansa ilk iletişim.** “[Veri sorumlusu] olarak [başvuru kanalı veya başka doğrulanmış kaynak] üzerinden referans kişisi olarak belirtildiniz. [İletişim bilgileriniz ve alınan görüşme notu], [yöntem] ile [referans kontrolüne özgü amaç] için [ilgili m.5/6 bendi] kapsamında işlenir. Alıcılar ve haklarınız için [ilk iletişimde bildirilen bilgi ve ayrıntılı metne erişim yolu].” Önceden bir aktarım varsa Aydınlatma Tebliği m.6 kapsamındaki zamanını ayrıca kontrol et. Referans sözleşmenin tarafı olmadığından m.5/2(c)'yi referansın verisine uygulama; m.5/2(f) değerlendiriliyorsa zorunluluğu ve dengeyi belgele, açık rızayı yedek dayanak olarak ekleme. Aday metnindeki saklama süresini referans kaydına kopyalama; referans kaydı için ayrı tetikleyici ve süre belirle.
 
 ## Klinik ve muayene süreci
 
@@ -44,7 +44,7 @@ Faturalama, tıbbi kayıt, randevu, varsa pazarlama veya görüntü kullanımı 
 
 ## Kamera ve ziyaretçi
 
-**İlk katman levha.** “[Veri sorumlusu] bu alanda [belirli amaç] için [kamera ile izleme ve varsa görüntü kaydı] yapmaktadır. Ayrıntılı bilgi ve başvuru yolları için [QR ve okunabilir alternatif erişim yolu].” Levhayı kişinin izleme alanına girmeden önce görebileceği yere koy.
+**İlk katman levha.** “[Veri sorumlusu] bu alanda [belirli amaç] için [kamera ile izleme ve varsa görüntü kaydı] yapmaktadır. Ayrıntılı bilgi ve başvuru yolları için [QR ve okunabilir alternatif erişim yolu].” Levhayı kişinin izleme alanına girmeden önce görebileceği yere koy. Ses kaydı, yüz tanıma veya yakınlaştırma olmadığı gibi bir teknik iddiayı cihaz ayarı belgelenmeden levhaya veya ayrıntılı metne düz cümle olarak yazma; `[DOLDURULACAK: cihaz ayarıyla teyit edilecek bilgi]` yer tutucusu bırak ve eksik kanıtı iç notta göster.
 
 **Ayrıntılı metin.** “[İzlenen alanlar] bölgesinde [görüntünün canlı izlenmesi ve varsa kaydı] yoluyla elde edilen veriler [amaç] için [m.5 veya gerektiğinde m.6'nın somut bendi] kapsamında işlenir. Kayıtlara [yetkili roller] erişebilir. [Kayıt türü] [doğrulanmış süre veya belirleme ölçütü] kadar muhafaza edilir. [Fiilî alıcı] ile [somut aktarım amacı] için [gerekli kayıtlar] paylaşılır.” Ses, biyometrik analiz ve ziyaretçi defteri gibi farklı işlemleri ve dayanaklarını ayrı değerlendir. [Kurumun kamera açıklaması](https://www.kvkk.gov.tr/Icerik/8770/is-yerlerinde-guvenlik-kamerasi-sistemi-kullaniminda-dikkat-edilecek-hususlara-dair-kamuoyu-duyurusu).
 

@@ -25,6 +25,8 @@ Yayımlanmadı. Etiket itildiğinde `kvkk.zip` kendiliğinden üretilir.
 - Hesaplayıcı idari izin gününü tatil saymıyor, kullanıcının verdiği güne dayanan uzamada ihtiyatlı tarihi koruyor, zımni ret tarihini son gün değil tetikleyici olarak gösteriyor.
 - Dosyalar arası tutarlılık gözden geçirmesiyle yönlendirme tablosu, dizin bağlantıları ve tekrar eden kurallar tek ifadeye indirildi.
 - Her referans dosyasının başına içerik tarihi eklendi.
+- Değerlendirme: 25 senaryo skill yüklü ajanla çalıştırılıp bağımsız puanlandı (14 geçti, 11 kaldı); sonuçlar `EVALUATION.md` kaydında. Kalan senaryolardan ve puanlayıcı notlarından çıkan boşluklar giderildi: başvuru tarihlerinin ayrı ispatı ve kayıt bazında silme cevabı, erken retten sonra hemen şikâyet, aktarımın m.5/m.6 sebebi, ilk temas kaydının müvekkil dosyasından ayrılması, doğrulanmamış teknik iddianın yer tutucuyla gösterilmesi, klinik ve pazarlama metinlerinin teslimi, yerleşiklik sorusu, yüklenecek belgede insan incelemesi, kamu ilanında görev maddesi, unutulma ölçütlerinin özet olarak sunulması ve karar künyeleri. `SKILL.md` yönlendirme tablosuna çerez, sağlık, üçüncü kişiye aydınlatma ve ceza tutarı satırları eklendi; `ihlal --ogrenme` için biçim açıklaması eklendi. 2022/768 özetinin yaptırım dayanağı (m.12/1, m.18/1(b)) karar özetinden doğrulanarak eklendi.
+
 
 ## 1.1.1
 
