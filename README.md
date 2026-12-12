@@ -1,6 +1,10 @@
 # KVKK Skill
 
-6698 sayılı Kişisel Verilerin Korunması Kanunu için Türkçe bir [Agent Skill](https://agentskills.io/specification). Yapay zekâ asistanına KVKK işlerinde kaynaklı ve tarih bilinciyle çalışmayı öğretir. Uyum denetimi ve belge taslağı, VERBİS, yurt dışına aktarım ve standart sözleşme bildirimi, ilgili kişi başvurusu, Kurula şikâyet, veri ihlali ve idari dava için iş akışları içerir.
+![KVKK Skill: 6698 sayılı Kanun için Türkçe Agent Skill](.github/social-preview.png)
+
+KVKK uyumu ve kişisel verilerin korunması için Türkçe bir [Agent Skill](https://agentskills.io/specification). Claude Code, Claude, Codex ve OpenCode'daki yapay zekâ asistanına 6698 sayılı Kişisel Verilerin Korunması Kanunu işlerinde kaynaklı ve tarih bilinciyle çalışmayı öğretir. Aydınlatma metni, açık rıza metni, VERBİS kaydı, kişisel veri envanteri, saklama ve imha politikası, yurt dışına aktarım ve standart sözleşme bildirimi, ilgili kişi başvurusu, Kurula şikâyet, veri ihlali bildirimi ve idari para cezasına karşı dava için iş akışları içerir.
+
+*Turkish data protection law (KVKK, Law No. 6698) skill for AI agents: privacy notices, explicit consent, VERBİS registration, cross-border transfers, data subject requests, breach notification and KVKK–GDPR comparison.*
 
 Paket Markdown dosyalarından ve yalnız standart kütüphane kullanan isteğe bağlı bir Python süre hesaplayıcısından oluşur. API anahtarı, model kurulumu veya ücretli bağlantı gerektirmez. Güncel sürüm 1.2.0, içerik tarihi 20.11.2026.
 
